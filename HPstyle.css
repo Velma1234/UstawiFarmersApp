@@ -1,0 +1,71 @@
+body{
+    background-color: azure;
+    margin: 0 auto;
+}
+.navSection{
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #4F7942;
+}
+.navSection img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; 
+    
+}
+.navSection h1{
+    padding-right: 30px;
+    color: white;
+}
+.navSection ul{
+    padding: 3px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.navSection li{
+    list-style: none;
+    padding: 5px;
+    font-weight: bold;
+}
+.navSection a{
+    color:#1D4F06 ;
+    text-decoration: none;
+}
+.navSection a:hover{
+    color: white;
+}
+.about{
+    padding: 20px;
+    background-image: url(images/aboutBG.jpg);
+    background-size: 100% 100%;
+    color: white;
+}
+.about h1{
+    font-size: 5rem;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-weight: bolder;
+    align-items: center;
+}
+.about p{
+    font-size: x-large;
+}
+
+.appActivities{
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.activity{
+    background-color: White;
+    text-align: center;
+    padding: 10px;
+    border:1px solid #1D4F06;
+    border-radius: 5px;
+    box-shadow: 0 8px 20px #4F7942;
+}
+footer{
+    text-align: center;
+}

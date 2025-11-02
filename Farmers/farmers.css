@@ -1,0 +1,665 @@
+body{
+    background-image: url(../Images/farmBg.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0 auto;
+    
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 3rem;
+    padding: 5px;
+}
+.Form{
+    margin: 0 auto;
+    padding:20px;
+    background-color: whitesmoke;
+    width: 400px;
+    height: fit-content;
+    border: 2px solid #1D4F06;
+    border-radius: 5px;
+    color: #1D4F06;
+    box-shadow: 0 8px 20px #488A0F;
+}
+
+.Form label{
+    display: block;
+    font-weight: bolder;
+    padding: 5px;
+}
+.Form input{
+    padding: 8px 15px;
+    width: 370px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.Form button{
+    background-color: #1D4F06;
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+h4{
+    text-align: center;
+    align-items: center;
+}
+h4 a{
+    color:#488A0F;
+    font-weight: bolder;
+    font-size: larger;
+    padding: 5px;
+    text-decoration: none;
+}
+h4 a:hover{
+    color: White;
+    font-weight: bolder;
+}
+
+/* Welcome page */
+.navSection{
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #4F7942;
+}
+.navSection img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; 
+    
+}
+.navSection h2{
+    padding-right: 30px;
+    color: white;
+}
+.navSection ul{
+    padding: 3px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.navSection li{
+    list-style: none;
+    padding: 5px;
+    font-weight: bold;
+}
+.navSection a{
+    color:#1D4F06 ;
+    text-decoration: none;
+}
+.navSection a:hover{
+    color: white;
+}
+
+/* hamburger menu */
+.hamburger{
+            padding-top: 20px;
+            display:none;
+            font-size:30px;
+            background: none;
+            border:none;
+            border-radius: 5px;
+            cursor:pointer;
+            color:white;
+            z-index:1002;
+        }
+        /* on smaller screens */
+        @media(max-width:768px){
+            .navSection ul{
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-between;
+                padding:5px 10px;
+                position: relative;
+            }
+            .nav-section li{
+                padding:10px 0px;
+            }
+            .hamburger{
+                display:block;
+            }
+
+            .menu {
+                display: none;  
+                position: absolute;
+                top: 50px; 
+                right: 0;
+                background: #4F7942;
+                width: 70vw;
+                max-width: 250px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                border-radius: 0 0 7px 7px;
+                z-index: 1001;
+                }
+            /* hiding meny by default */
+            .menu.active{
+            display:block; 
+             }
+
+             .navSection ul{
+                padding: 0 0 10px 0;
+                margin :0;
+             }
+             .navSection li{
+                padding: 12px 20px;
+                text-align: left;
+             }
+
+        }
+
+.Content{
+    background-color: rgba(255, 255, 255, 0.467);
+    padding: 10px;
+}
+.intro{
+    border-radius: 5px;
+    margin: 0 auto;
+    background-color:#4f7942;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    height: 500px;
+}
+.intro img{
+    padding-top: 60px;
+    width: 300px;
+    border-radius: 10px;
+}
+.intro .desc{
+    background-color: #4f7942d1;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-size: x-large;
+}
+.intro p{
+    padding-top: 40px;
+    font-size: 2rem;
+}
+h2{
+    text-align: center;
+}
+
+.intro2{
+    
+    padding: 40px;
+    background-image: url(../Images/ustawiWeatherImage.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0 auto;
+    color: white;
+    border-radius: 5px;
+}
+.intro2 .desc2{
+    border-radius: 5px;
+
+    padding: 5px;
+    text-align: center;
+    background-color: #4F7942;
+}
+.intro2 .info{
+    margin: 0 auto;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.intro2 .card{
+    margin: 0 auto;
+    background-color: #4f7942c3;
+    border-radius: 5px;
+    padding: 5px;
+    width: 200px;
+    height: 200px;
+}
+
+
+
+/* weather dash board */
+ 
+.weatherDashboard {
+    margin: 0 auto;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.236);
+    border-radius: 5px;
+    width: max-content;
+    padding: 10px;
+    box-shadow: 0px 5px 7px black;
+    text-align: center;
+}
+.weatherDashboard h1{
+    color: #001A00;
+}
+.weatherDashboard input{
+    width: 70%;
+    padding: 10px 20px;
+    border: 1px #001A00;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.weatherDashboard button{
+    font-weight: bolder;
+    padding: 10px 20px;
+    background-color: #001a00;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.weatherDashboard .cityForecast{
+    padding: 10px;
+    padding-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size:large;
+    
+}
+.cityForecast span{
+    color:#00FF00;
+    font-weight: 600;
+}
+.weatherTempSection{
+    display: flex; 
+    gap: 8px; 
+    align-items: center; 
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.weatherTemp{
+    font-size: 80px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #001A00;
+}
+.weatherTempIcon{
+    margin-top: 5px;
+    
+}
+.weatherTempSymbol{
+    padding-top: 20px;
+    justify-content: space-around;
+}
+
+.weatherDashboard .weatherForecast{
+    display: flex;
+    padding: 5px;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.weatherDashboard .weatherForecastDay{
+    padding: 5px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.weatherForecastTemp{
+    color:#00FF00;
+    padding: 0 10px;
+}
+
+
+
+/* market dash board */
+.marketSection{
+    padding: 10px;
+    background: url(../Images/marketpricesimg.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: rgba(255, 255, 255, 0.36);
+}
+
+  .searchSection{
+    padding:5px;
+    text-align: center;
+    gap: 10px;
+}
+
+.searchSection input{
+    padding: 14px 29px;
+    width: 50%;
+    border-radius: 3px;
+    border: 1px solid #001A00
+}
+.searchSection button{
+    padding: 13px 28px;
+    background-color: #001A00;
+    border-radius: 3px;
+    color: #E6FFE6;
+    font-weight: bolder;
+    border: none;
+    cursor: pointer;
+}
+  .marketsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 10px;
+    justify-content: center;
+}
+
+.marketCard {
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    align-items: center;
+    text-align: center;
+    max-width: 350px;
+    box-shadow: 1 2px 2px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.cardHeader {
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.marketCropTitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #001A00;
+
+}
+
+.cardBody {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 0.7rem;
+    justify-content: center;
+}
+
+.marketColumn {
+    flex: 1;
+    background: #fff;
+    box-shadow: 1px 2px 2px 2px #008000;
+    border-radius: 5px;
+    margin: 2px;
+    padding: 8px 6px;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.marketColumn h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: #001A00;
+}
+
+.marketColumn p {
+    margin: 0;
+    padding: 3px;
+    border-radius: 5px;
+    background-color: #00800083;
+    color: white;
+    width: 100%;
+}
+
+.marketFooter {
+    width: 100%;
+    text-align: left;
+    font-size: 0.95rem;
+    padding: 2px 0 2px 4px;
+    color: #222;
+    opacity: 0.8;
+    display: flex;
+    justify-content: space-between;
+}
+.marketLocation {
+    color: #021e02;
+    font-style: italic;
+}
+
+
+/* planting section */
+  .searchSection{
+    padding:5px;
+    text-align: center;
+}
+
+.searchSection input{
+    width: 70%;
+    border: 1px #001A00;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px 20px; 
+}
+.searchSection button{
+    width: 20%;
+    padding: 10px 20px;
+    background-color: #001A00;
+    border-radius: 3px;
+    color: #E6FFE6;
+    font-weight: bolder;
+    border: none;
+    cursor: pointer;
+}
+
+
+   .seasonsGrid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    padding: 10px;
+    justify-content: center;
+    }
+    .seasonCard{
+        background-color: whitesmoke;
+        padding: 10px;
+        border-radius: 5px;
+        align-items: center;
+        text-align: center;
+        flex: 0 0 300px;
+        max-width: 450px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        display: flex;
+        flex-direction: column;
+    }
+    .cardHeader {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    .cropAvatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        background: #001A00;
+        margin-right: 0.7rem;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        display: inline-block;
+    }
+    .cropAvatar.noImage {
+        background: #e6ffe6b6;
+        border: 2px solid #001A00;
+    }
+    .cropTitle {
+        flex: 1;
+        font-size: 1.2rem;
+        text-align: left;
+        margin-right: auto;
+    }
+    .arrowNav {
+        font-size: 2rem;
+        color: #008000;
+        text-decoration: none;
+        transition: color 0.2s;
+        margin-left: 10px;
+    }
+    .arrowNav:hover {
+        color: #001A00;
+    }
+    .cardBody {
+        display: flex;
+        gap: 8px;
+        width: 100%;
+        margin-bottom: 0.7rem;
+    }
+    .seasonColumn {
+        flex: 1;
+        background: #fff;
+        box-shadow: 1px 2px 2px black;
+        border-radius: 5px;
+        margin: 2px;
+        padding: 8px 6px;
+        min-height: 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .seasonColumn h3 {
+        margin-top: 0;
+        font-size: 1rem;
+        color: #001A00;
+    }
+    .seasonColumn p {
+        margin: 0;
+        padding: 3px;
+        border-radius: 5px;
+        background-color: #00800083;
+        color: white;
+        width: 100%;
+    }
+    .readMore {
+        color:#001a00a2;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 4px;
+    }
+
+
+
+/* profile page */
+
+
+.profileContainer {
+    margin: 0 auto;
+    padding:20px;
+    background-color: rgba(255, 255, 255, 0.521);
+    width: 400px;
+    height: fit-content;
+    border: 2px solid #1D4F06;
+    border-radius: 5px;
+    color: #1D4F06;
+    box-shadow: 0 8px 20px #488A0F;
+}
+
+.profileContainer label{
+    display: block;
+    font-weight: bolder;
+    padding: 5px;
+}
+.profileContainer input{
+    padding: 8px 15px;
+    width: 370px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.profileContainer button{
+    background-color: #1D4F06;
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.logoutBtn{
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border-radius: 5px;
+}
+
+
+/* RESPONSIVE  */
+/* welcome page mobile screen */
+@media (max-width: 700px) {
+  .Content {
+    padding: 5px;
+    background-color: white;
+  }
+  h2 {
+    font-size: 1.4rem;
+  }
+  .intro,
+  .intro2 .info {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    gap: 12px;
+    padding: 10px 2px;
+  }
+  .intro img, .intro2 .card {
+    width: 200px;
+    height: auto;
+    padding-top: 10px;
+  }
+  .intro .desc, .intro2 .desc2 {
+    font-size: 1rem;
+    padding: 5px 2px;
+  }
+  .intro p, .intro2 p {
+    font-size: 1rem;
+    padding-top: 12px;
+  }
+  .intro2 {
+    padding: 10px 2px;
+    background-attachment: scroll;
+  }
+  .intro2 .info {
+    gap: 10px;
+  }
+}
+
+/* weather temp mobile screen */
+@media(max-width:600px){
+
+    .weatherDashboard{
+        width: 80%;
+        background-color: whitesmoke;
+    }
+    .weatherDashboard input{
+        width: 60%;
+        border: 2px #001A00;
+    }
+    .weatherDashboard button{
+        width: 20%;
+    }
+
+
+    .weatherDashboard .weatherTempSection{
+        align-items: center;
+        gap: 5px;
+        
+    }
+    .weatherDashboard .weatherForecast{
+        gap: 5px;
+    }
+     
+}
+
+

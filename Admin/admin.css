@@ -1,0 +1,389 @@
+body{
+    background-image: url(../Images/farmBg.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0 auto;
+}
+.navSection{
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #4F7942;
+}
+.navSection img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; 
+    
+}
+.navSection h1{
+    padding-right: 30px;
+    color: white;
+}
+.navSection ul{
+    padding: 3px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.navSection li{
+    list-style: none;
+    padding: 5px;
+    font-weight: bold;
+}
+.navSection a{
+    color:#1D4F06 ;
+    text-decoration: none;
+}
+.navSection a:hover{
+    color: white;
+}
+/* Admin login page */
+.Form{
+    margin: 0 auto;
+    padding:20px;
+    background-color: whitesmoke;
+    width: 400px;
+    height: fit-content;
+    border: 2px solid #1D4F06;
+    border-radius: 5px;
+    color: #1D4F06;
+    box-shadow: 0 8px 20px #488A0F;
+}
+h1{
+    text-align: center;
+}
+
+.Form label{
+    display: block;
+    font-weight: bolder;
+    padding: 5px;
+}
+.Form input{
+    padding: 8px 15px;
+    width: 370px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.Form button{
+    background-color: #1D4F06;
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+h4{
+    text-align: center;
+    align-items: center;
+}
+h4 a{
+    color:#488A0F;
+    font-weight: bolder;
+    font-size: larger;
+    padding: 5px;
+    text-decoration: none;
+}
+h4 a:hover{
+    color: White;
+    font-weight: bolder;
+}
+p{
+    text-align: center;
+}
+
+
+/* overal dashboard container styling */
+.adminDashboard{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: rgba(255, 255, 255, 0.463);
+    border-radius: 5px;
+    border: 2px solid #001A00;
+    width: 700px;
+    margin: 40px auto;
+    
+}
+.admincontent{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    border-right:2px solid #001A00;
+}
+.admincontent button{
+    background-color: #b5e507b9;
+    border: none;
+    border-bottom:1px solid #001A00;
+    padding: 20px;
+    font-weight: 600;
+    font-size: 14pt;
+    cursor: pointer;
+    transition: 2s;
+
+}
+.admincontent button:hover{
+    background-color: #e6ffe674;
+}
+/* header section styling */
+.adminContainer{
+    position: absolute;
+    top: 80px;
+    left: 25px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap: 15px;
+    color: #E6FFE6;
+    padding: 15px 25px;
+}
+
+/* right side dashboard styling */
+
+.dashboard{
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start ;
+    gap: 30px;
+    padding: 100px 30px 30px ;
+    width: 100%;
+}
+.card{
+    border:2px solid #001A00;
+    border-radius: 5px;
+    padding: 40px;
+    text-align: center;
+    background-color: #E6FFE6;
+}
+.card h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+.analytics-section {
+    background-color: rgba(255, 255, 255, 0.722);
+    margin: 40px auto;
+    text-align: center;
+}
+ canvas {
+            margin-top: 20px;
+            max-width: 200px;
+            max-height: 200px;
+        }
+
+/* Market prices styling */
+/* admin form */
+.adminMarket{
+    background-color: rgba(255, 255, 255, 0.292);
+    padding: 30px;
+    width: 500px;
+    height: fit-content;
+    border-radius: 5px;
+    margin: 0 auto;
+   box-shadow: #00800051 1px 4px 4px 1px;
+}
+.adminMarket h1{
+    text-align: center;
+}
+.adminMarket label{
+    display: block;
+    font-weight: bold;
+    padding: 2px;
+}
+.adminMarket input{
+    padding: 10px 20px;
+    border-color: #E6FFE6;
+    border-radius: 5px;
+    width:90%;
+    color: #001A00;
+}
+.adminMarket button{
+    padding: 10px;
+    display: block;
+    margin: 0 auto;
+    background-color: #001A00;
+    color: #E6FFE6;
+    font-weight: bold;
+    border-radius: 5px;
+    width:90%;
+    cursor: pointer;
+}
+
+h2{
+    text-align: center;
+    color: white;
+    font-size: xx-large;
+}
+
+.dataSection{
+    background-color: #1d4f0660;
+    padding: 20px;
+}
+.dataSection table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #e6ffe6;
+    border-radius: 6px;
+    box-shadow: 0 0 6px rgba(0, 128, 0, 0.2);
+  }
+
+ .dataSection th, td {
+    border: 1px solid #001a00;
+    padding: 10px;
+    text-align: center;
+  }
+
+ .dataSection th {
+    background-color: #008000;
+    color: white;
+    font-weight: bold;
+  }
+
+ .dataSection tr:nth-child(even) {
+    background-color: #f2fff2;
+  }
+
+ .dataSection tr:hover {
+    background-color: #ccffcc;
+    transition: 0.3s;
+  }
+
+
+/* styling update planting */
+/* admin form */
+.planting{
+    background-color:rgba(255, 255, 255, 0.426);
+    padding: 20px;
+    width: 500px;
+    height: fit-content;
+    border-radius: 5px;
+    margin: 0 auto;
+   box-shadow: #00800051 1px 4px 4px 1px;
+
+}
+.planting label{
+    display: block;
+    font-weight: bold;
+    padding: 2px;
+}
+.planting input{
+    padding: 10px 20px;
+    border-color: #E6FFE6;
+    border-radius: 5px;
+    width:90%;
+    color: #001A00;
+}
+
+.planting textarea{
+    padding: 15px 25px;
+    border-color: #E6FFE6;
+    border-radius: 5px;
+    width:90%;
+    color: #001A00;
+}
+.planting button{
+    padding: 10px;
+    display: block;
+    margin: 0 auto;
+    background-color: #001A00;
+    color: #E6FFE6;
+    font-weight: bold;
+    border-radius: 5px;
+    width:90%;
+    cursor: pointer;
+}
+
+/* Analytics  */
+.analytics{
+    background-color: rgba(255, 255, 255, 0.512);
+    padding: 20px;
+    width: 500px;
+    height: fit-content;
+    border-radius: 5px;
+    margin: 0 auto;
+   box-shadow: #00800051 1px 4px 4px 1px;
+  
+}
+.analytics h1{
+    text-align: center;
+}
+.analytics button{
+    padding: 10px;
+    display: block;
+    margin: 0 auto;
+    background-color: #001A00;
+    color: #E6FFE6;
+    font-weight: bold;
+    border-radius: 5px;
+    width:90%;
+    cursor: pointer;
+}
+.analyticsSection{
+    border:2px solid #001a0033;
+    border-radius: 5px;
+    padding: 40px;
+    text-align: center;
+    background-color: #e6ffe632;
+    justify-content: space-between;
+}
+
+/* profile page */
+
+
+.profileContainer {
+    margin: 0 auto;
+    padding:20px;
+    background-color: rgba(255, 255, 255, 0.521);
+    width: 400px;
+    height: fit-content;
+    border: 2px solid #1D4F06;
+    border-radius: 5px;
+    color: #1D4F06;
+    box-shadow: 0 8px 20px #488A0F;
+}
+
+.profileContainer label{
+    display: block;
+    font-weight: bolder;
+    padding: 5px;
+}
+.profileContainer input{
+    padding: 8px 15px;
+    width: 370px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.profileContainer button{
+    background-color: #1D4F06;
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.logoutBtn{
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border-radius: 5px;
+}
+
+
+.UsersData table{
+    background-color:#1D4F06;
+    color: white;
+}
