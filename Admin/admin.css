@@ -387,3 +387,445 @@ h2{
     background-color:#1D4F06;
     color: white;
 }
+
+/* hamburger menu */
+.hamburger{
+            padding-top: 20px;
+            display:none;
+            font-size:30px;
+            background: none;
+            border:none;
+            border-radius: 5px;
+            cursor:pointer;
+            color:white;
+            z-index:1002;
+        }
+        /* on smaller screens */
+        @media(max-width:768px){
+            .navSection ul{
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-between;
+                padding:5px 10px;
+                position: relative;
+            }
+            .nav-section li{
+                padding:10px 0px;
+            }
+            .hamburger{
+                display:block;
+            }
+
+            .menu {
+                display: none;  
+                position: absolute;
+                top: 50px; 
+                right: 0;
+                background: #4F7942;
+                width: 70vw;
+                max-width: 250px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                border-radius: 0 0 7px 7px;
+                z-index: 1001;
+                }
+            /* hiding meny by default */
+            .menu.active{
+            display:block; 
+             }
+
+             .navSection ul{
+                padding: 0 0 10px 0;
+                margin :0;
+             }
+             .navSection li{
+                padding: 12px 20px;
+                text-align: left;
+             }
+
+        }
+   /* styling experts section */
+   .expertCard, .formCard { 
+        margin: 0 auto;
+        padding:10px;
+        background-color: rgba(255, 255, 255, 0.83);
+        width: 400px;
+        height: fit-content;
+        border: 2px solid #1D4F06;
+        border-radius: 5px;
+        color: #1D4F06;
+        box-shadow: 0 8px 20px #488A0F;
+     }
+     .formCard h2{
+        color: #008000;
+
+     }
+
+        .formCard label{
+        display: block;
+        font-weight: bolder;
+        }
+       .formCard input{
+            padding: 8px 15px;
+            width: 370px;
+            border: 1px solid #1D4F06 ;
+            border-radius: 5px;
+        }
+        .formCard textarea{
+            width: 370px;
+            border: 1px solid #1D4F06 ;
+            border-radius: 5px;
+        }
+       .formCard button{
+            background-color: #1D4F06;
+            color: white;
+            font: bolder;
+            margin: 0 auto;
+            display: block;
+            padding: 7px;
+            border: 1px solid #1D4F06 ;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .contactLinks a { 
+            margin-right: 10px; 
+            text-decoration: none; }
+        .alert-success { 
+            background: #4CAF50;
+            color: white; padding: 10px; 
+            margin: 10px 0; 
+            border-radius: 5px;
+        }
+        .alert-error { background: #f44336;
+            color: white; 
+            padding: 10px; 
+            margin: 10px 0; 
+            border-radius: 5px;
+        }
+        .expertContainer {
+            margin: 0 auto;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .expertCard {
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        text-align: center;
+        }
+        .expertCard h3 {
+        color: #2e7d32;
+        margin: 0;
+        }
+        .expertCard .deleteBtn{
+                background-color: #1D4F06;
+                color: white;
+                font: bolder;
+                margin: 0 auto;
+                display: block;
+                padding: 7px;
+                border: 1px solid #1D4F06 ;
+                border-radius: 5px;
+            }
+        
+
+ /*  Responsive Styling for Admin Dashboard */
+
+/* Medium screens (tablets and small laptops) */
+@media (max-width: 992px) {
+    .adminDashboard {
+        flex-direction: column;
+        width: 90%;
+        align-items: center;
+    }
+
+    .admincontent {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid #001A00;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .admincontent button {
+        padding: 10px;
+        font-size: 13pt;
+    }
+
+    .dashboard {
+        padding: 50px 20px;
+    }
+}
+
+/* Small screens (phones) */
+@media (max-width: 600px) {
+    .adminDashboard {
+        flex-direction: column;
+        width: 95%;
+        margin: 20px auto;
+        border-width: 1px;
+    }
+
+    .admincontent {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        border: none;
+        border-bottom: 2px solid #001A00;
+    }
+
+    .admincontent button {
+        width: 90%;
+        margin: 5px 0;
+        font-size: 12pt;
+        padding: 12px;
+    }
+
+    .dashboard {
+        padding: 30px 15px;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card p {
+        font-size: 22px;
+    }
+
+    .adminContainer {
+        flex-direction: column;
+        align-items: flex-start;
+        position: relative;
+        top: 0;
+        left: 0;
+        padding: 10px;
+        gap: 5px;
+    }
+
+    canvas {
+        max-width: 150px;
+        max-height: 150px;
+    }
+}
+/* 📱 Responsive Design for Market Prices Section */
+
+/* Medium screens (tablets, small laptops) */
+@media (max-width: 992px) {
+    .adminMarket {
+        width: 80%;
+        padding: 20px;
+    }
+
+    .adminMarket input,
+    .adminMarket button {
+        width: 90%;
+    }
+
+    .dataSection {
+        padding: 15px;
+    }
+
+    .dataSection table {
+        font-size: 14px;
+    }
+}
+
+/* Small screens (phones) */
+@media (max-width: 600px) {
+    .adminMarket {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .adminMarket h1 {
+        font-size: 1.5rem;
+    }
+
+    .adminMarket input,
+    .adminMarket button {
+        width: 90%;
+        font-size: 1rem;
+        padding: 8px;
+    }
+
+   
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* styling update planting */
+/* admin form */
+.planting{
+    background-color:rgba(255, 255, 255, 0.426);
+    padding: 20px;
+    width: 500px;
+    height: fit-content;
+    border-radius: 5px;
+    margin: 0 auto;
+   box-shadow: #00800051 1px 4px 4px 1px;
+
+}
+.planting label{
+    display: block;
+    font-weight: bold;
+    padding: 2px;
+}
+.planting input{
+    padding: 10px 20px;
+    border-color: #E6FFE6;
+    border-radius: 5px;
+    width:90%;
+    color: #001A00;
+}
+
+.planting textarea{
+    padding: 15px 25px;
+    border-color: #E6FFE6;
+    border-radius: 5px;
+    width:90%;
+    color: #001A00;
+}
+.planting button{
+    padding: 10px;
+    display: block;
+    margin: 0 auto;
+    background-color: #001A00;
+    color: #E6FFE6;
+    font-weight: bold;
+    border-radius: 5px;
+    width:90%;
+    cursor: pointer;
+}
+
+/* Analytics  */
+.analytics{
+    background-color: rgba(255, 255, 255, 0.512);
+    padding: 20px;
+    width: 500px;
+    height: fit-content;
+    border-radius: 5px;
+    margin: 0 auto;
+   box-shadow: #00800051 1px 4px 4px 1px;
+  
+}
+.analytics h1{
+    text-align: center;
+}
+.analytics button{
+    padding: 10px;
+    display: block;
+    margin: 0 auto;
+    background-color: #001A00;
+    color: #E6FFE6;
+    font-weight: bold;
+    border-radius: 5px;
+    width:90%;
+    cursor: pointer;
+}
+.analyticsSection{
+    border:2px solid #001a0033;
+    border-radius: 5px;
+    padding: 40px;
+    text-align: center;
+    background-color: #e6ffe632;
+    justify-content: space-between;
+}
+/* Responsive Design for Planting */
+
+/* Medium screens (tablets and small laptops) */
+@media (max-width: 992px) {
+    .planting {
+        width: 80%;
+        padding: 15px;
+        box-shadow: none;
+        
+    }
+
+    .planting input,
+    .planting textarea,
+    .planting button,
+    .analytics button {
+        width: 90%;
+        font-size: 1rem;
+    }
+
+
+}
+
+/* Small screens (phones) */
+@media (max-width: 600px) {
+    .planting {
+        
+        width: 70%;
+        padding: 20px;
+    }
+
+    .planting label,
+    .analytics h1 {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .planting input,
+    .planting textarea {
+        width: 90%;
+        padding: 10px;
+        font-size: 1rem;
+    }
+
+    .planting button {
+        width: 100%;
+        padding: 10px;
+        font-size: 1rem;
+    }
+}
+
+/* profile page */
+/* Tablets & small laptops */
+@media (max-width: 768px) {
+  .profileContainer {
+    width: 70%;
+    padding: 15px;
+  }
+
+  .profileContainer input {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .profileContainer button,
+  .logoutBtn {
+    width: 40%;
+  }
+}
+
+/* Small phones (portrait) */
+@media (max-width: 480px) {
+  .profileContainer {
+    width: 70%;
+    padding: 10px;
+    box-shadow: 0 4px 10px #488A0F;
+  }
+
+  .profileContainer input {
+    width: 90%;
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+
+  .profileContainer button,
+  .logoutBtn {
+    padding: 8px;
+    font-size: 0.9rem;
+    width: 50%;
+  }
+}
+
+
+
+
+

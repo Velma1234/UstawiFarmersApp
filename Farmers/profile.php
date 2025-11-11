@@ -77,7 +77,6 @@ $conn->close();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Farmer Profile</title>
 <link rel="stylesheet" href="farmers.css?v=1.0.2">
-
     <link rel="manifest" href="manifest.json" />
 </head>
 <body>
@@ -139,11 +138,11 @@ $conn->close();
         <!--  Logout button -->
           <div class="logoutBtn" >
         <form method="POST" action="profile.php" style="margin-top: 15px;">
-            <button type="submit" name="logoutBTN" style="background-color: red;">Logout</button>
+            <button type="submit" name="logoutBTN">Logout</button>
         </form>
         </div>
     </div>
-<script src="../js/app.js"></script>
+
 <script src="../js/farmers.js"></script>
 </body>
 </html>

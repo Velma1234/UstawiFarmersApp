@@ -124,6 +124,6 @@ document.getElementById("password").addEventListener("input", function() {
     }
 });
 </script>
-<script src="../js/app.js"></script>
+
 </body>
 </html>

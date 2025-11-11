@@ -49,6 +49,7 @@
         <input type="text" placeholder="Enter city" id="cityInput"> 
 
         <button type="submit" class="cityBtn" id="cityBtn">SUBMIT</button>
+        
     </form>
     <div class="cityForecast">
        
@@ -102,6 +103,6 @@
     
    <script src="../js/farmers.js"></script>
     <script src="weather.js"></script>
-    <script src="../js/app.js"></script>
+    
 </body>
 </html>

@@ -56,15 +56,16 @@ $conn->close();
 
         <div>
         <nav>
-        <ul>
-            <li><a href="adminPanel.php">Dashboard</a></li>
-            <li><a href="updateMarketPrices.php">Market Prices</a></li>
-            <li><a href="updatePlantingSeasons.php">Planting season</a></li>
-            
-            <li><a href="adminlogout.php">Profile</a></li>
-            
-            
-        </ul>
+        <button class="hamburger" aria-label="Menu">&#9776;
+                </button>
+                    <div class="menu">
+                        <ul>
+                           <li><a href="adminPanel.php">Dashboard</a></li>
+                           <li><a href="updateMarketPrices.php">Market Prices</a></li>
+                           <li><a href="updatePlantingSeasons.php">Planting season</a></li>
+                           <li><a href="adminlogout.php">Profile</a></li> 
+                        </ul>
+                    </div>
         </nav>
         </div>
 
@@ -108,6 +109,7 @@ $conn->close();
         </table>
 
     </div>
-    <script src="../js/app.js"></script>
+<script src="../js/farmers.js"></script>
+
 </body>
 </html>

@@ -63,6 +63,7 @@ $result = $conn->query($sql);
             <form action="planting.php" method="get">
                 <input type="text" name="search" placeholder="Enter crop name" value="<?= htmlspecialchars($search) ?>">
                 <button type="submit" class="cityBtn" id="cityBtn">Search Crop</button>
+                
             </form>
         </div>
 
@@ -133,7 +134,7 @@ $result = $conn->query($sql);
         }
     }
     </script>
-    <script src="../js/app.js"></script>
+    
     <script src="../js/farmers.js"></script>
     
 

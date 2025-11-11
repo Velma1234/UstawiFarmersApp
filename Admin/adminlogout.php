@@ -67,13 +67,16 @@ $conn->close();
         </div>
         <div>
             <nav>
-                <ul>
-                    <li><a href="adminPanel.php">Dashboard</a></li>
-                    <li><a href="updateMarketPrices.php">Market Prices</a></li>
-                    <li><a href="updatePlantingSeasons.php">Planting season</a></li>
-                    
-                    <li><a href="adminlogout.php">Profile</a></li>
-                </ul>
+                <button class="hamburger" aria-label="Menu">&#9776;
+                </button>
+                    <div class="menu">
+                        <ul>
+                           <li><a href="adminPanel.php">Dashboard</a></li>
+                           <li><a href="updateMarketPrices.php">Market Prices</a></li>
+                           <li><a href="updatePlantingSeasons.php">Planting season</a></li>
+                           <li><a href="adminlogout.php">Profile</a></li> 
+                        </ul>
+                    </div>
             </nav>
         </div>
     </div>
@@ -110,10 +113,11 @@ $conn->close();
         <!--  Logout button -->
           <div class="logoutBtn" >
         <form method="POST" action="adminlogout.php" style="margin-top: 15px;">
-            <button type="submit" name="logoutBTN" style="background-color: red;">Logout</button>
+            <button type="submit" name="logoutBTN" >Logout</button>
         </form>
         </div>
     </div>
-<script src="../js/app.js"></script>
+
+<script src="../js/farmers.js"></script>
 </body>
 </html>

@@ -23,7 +23,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
         if(password_verify($password, $password_hash)){
             session_start();
             $_SESSION['email'] = $email;
-            $_SESSION['password'] = $password;
+            $_SESSION['username'] = $username;
+            
 
             header("Location: welcome.php");
                 exit();
@@ -75,6 +76,6 @@ $conn->close();
 
     
     </div>
-    <script src="../js/app.js"></script>
+    <script src="../js/farmers.js"></script>
 </body>
 </html>

@@ -57,6 +57,7 @@ body{
     display: flex;
     justify-content: space-between;
     gap: 10px;
+  
 }
 .activity{
     background-color: White;
@@ -66,6 +67,143 @@ body{
     border-radius: 5px;
     box-shadow: 0 8px 20px #4F7942;
 }
+.expert{
+  background-image: url(images/expert.jpg);
+  display: flex;
+  gap: 30px;
+  padding: 10px;
+  padding-top: 30px;
+  background-color: #4F7942;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  height: 450px;
+  
+}
+.expert h1{
+  font-size: 4rem;
+  color: white;
+}
+.expertInfo{
+  background-color: White;
+  text-align: center;
+  padding: 10px;
+  border:1px solid #1D4F06;
+  border-radius: 5px;
+  box-shadow: 0 8px 20px #4F7942;
+  height: fit-content;
+
+}
+.expertInfo span{
+  color:  #4F7942;
+}
+
 footer{
     text-align: center;
+}
+/* hamburger menu */
+.hamburger{
+            padding-top: 20px;
+            display:none;
+            font-size:30px;
+            background: none;
+            border:none;
+            border-radius: 5px;
+            cursor:pointer;
+            color:white;
+            z-index:1002;
+        }
+        /* on smaller screens */
+        @media(max-width:768px){
+            .navSection ul{
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-between;
+                padding:5px 10px;
+                position: relative;
+            }
+            .nav-section li{
+                padding:10px 0px;
+            }
+            .hamburger{
+                display:block;
+            }
+
+            .menu {
+                display: none;  
+                position: absolute;
+                top: 50px; 
+                right: 0;
+                background: #4F7942;
+                width: 70vw;
+                max-width: 250px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                border-radius: 0 0 7px 7px;
+                z-index: 1001;
+                }
+            /* hiding meny by default */
+            .menu.active{
+            display:block; 
+             }
+
+             .navSection ul{
+                padding: 0 0 10px 0;
+                margin :0;
+             }
+             .navSection li{
+                padding: 12px 20px;
+                text-align: left;
+             }
+
+        }
+        /* Phones */
+@media (max-width: 768px) {
+
+
+  
+
+  /* --- About --- */
+  .about h1 {
+    font-size: 2.5rem;
+  }
+
+  .about p {
+    font-size: 1rem;
+  }
+
+  /* --- Activities --- */
+  .appActivities {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .activity {
+    width: 90%;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 480px) {
+  .about h1 {
+    font-size: 2rem;
+  }
+
+  .navSection img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .navSection a {
+    font-size: 14px;
+  }
+
+  .activity {
+    padding: 10px;
+  }
+
+  .expert{
+  display: flex;
+  flex-wrap: wrap;
+  }
+
 }

@@ -71,8 +71,50 @@ while ($row = $monthResult->fetch_assoc()) {
 }
 
 
+// CSV Export Functionality 
+
+if (isset($_GET['export']) && $_GET['export'] === 'excel') {
+    require '../dbconnect.php';
+
+    //  headers to tell the browser to download a CSV file
+    header('Content-Type: text/csv; charset=utf-8');
+    header('Content-Disposition: attachment; filename=FarmersData.csv');
+
+    // Open output stream
+    $output = fopen('php://output', 'w');
+
+    // Column headers
+    fputcsv($output, ['Farmer ID', 'Full Name', 'Email', 'Status', 'Registered On']);
+
+    // Query farmers data
+    $query = "SELECT farmerID, firstname, lastname, email, status, createdAt FROM farmers";
+    $result = $conn->query($query);
+
+    if ($result && $result->num_rows > 0) {
+        while ($row = $result->fetch_assoc()) {
+            
+            fputcsv($output, [
+                $row['farmerID'],
+                $row['firstname'] . ' ' . $row['lastname'],
+                $row['email'],
+                ucfirst($row['status']),
+                $row['createdAt']
+            ]);
+        }
+    } else {
+        fputcsv($output, ['No data available']);
+    }
+
+    fclose($output);
+    exit; // Stop normal page rendering after download
+}
+
+
 
 $conn->close();
+
+
+
 ?>
 
 
@@ -84,7 +126,29 @@ $conn->close();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ustawi Admin</title>
     <link rel="stylesheet" href="admin.css">
-     <link rel="manifest" href="../manifest.json">
+     <style>
+        p{
+            font-size:2rem;
+            color:green;
+        }
+        button{
+            display: inline-block;
+            background-color: #27ae60;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .UsersData{
+            padding:20px;
+            background-color:#fff;
+        }
+        .UsersData h2{
+            color:green;
+        }
+     </style>
 </head>
 <body>
     <!-- top bar section -->
@@ -99,15 +163,18 @@ $conn->close();
 
         <div>
         <nav>
-        <ul>
-            <li><a href="adminPanel.php">Dashboard</a></li>
-            <li><a href="updateMarketPrices.php">Market Prices</a></li>
-            <li><a href="updatePlantingSeasons.php">Planting season</a></li>
-            
-            <li><a href="adminlogout.php">Profile</a></li>
-            
-            
-        </ul>
+        <button class="hamburger" aria-label="Menu">&#9776;
+                </button>
+                    <div class="menu">
+                        <ul>
+                           <li><a href="adminPanel.php">Dashboard</a></li>
+                           <li><a href="updateMarketPrices.php">Market Prices</a></li>
+                           <li><a href="updatePlantingSeasons.php">Planting season</a></li>
+                           <a href="addExperts.php">Experts</a></li>
+                           <li><a href="adminlogout.php">Profile</a></li> 
+                            <li> 
+                        </ul>
+                    </div>
         </nav>
         </div>
 
@@ -116,15 +183,7 @@ $conn->close();
 
     <div class="adminDashboard" >
         
-        <!-- content section 
-         <div class="admincontent">
         
-             <a href="adminPanel.php"><button>DASHBOARD</button></a>
-             <a href="updateMarketPrices.php"><button>UPDATE MARKET PRICES</button></a>
-             <a href="updatePlantingSeasons.php"><button>UPDATE PLANTING SEASONS</button></a>
-             <a href="UsageAnalytics.php"><button>ANALYTICS</button></a>
-            </div>
-             dashboard status -->
        <div class="dashboard">
         <h2>SYSTEM ANALYTICS</h2>
             <div class="card">
@@ -177,6 +236,9 @@ $conn->close();
     </div>
   <div class="UsersData" >
                    <h2>Registered Farmers</h2>
+                   <br>
+                   <p>download all the farmers data ---<button id="downloadCSV">DOWNLOAD CSV</button></p> <br><br>
+
                     <table border="1" cellspacing="0" cellpadding="5" width="100%">
                     <tr>
                         <th>ID</th>
@@ -311,7 +373,36 @@ $conn->close();
    });
     });
     </script>
-<script src="../js/app.js"></script>  
+
+    <!-- script to handle farmers data download -->
+    <script>
+document.getElementById("downloadCSV").addEventListener("click", function () {
+    let table = document.querySelector("table");
+    let rows = table.querySelectorAll("tr");
+    let csvContent = "";
+
+    rows.forEach(row => {
+        let cols = row.querySelectorAll("td, th");
+        let rowData = [];
+        cols.forEach(col => {
+            // Escape commas and quotes for CSV safety
+            let data = col.innerText.replace(/"/g, '""');
+            rowData.push(`"${data}"`);
+        });
+        csvContent += rowData.join(",") + "\n";
+    });
+
+    // Create a downloadable CSV file
+    let blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+    let url = URL.createObjectURL(blob);
+    let link = document.createElement("a");
+    link.href = url;
+    link.download = "FarmersData.csv"; // 
+    link.click();
+});
+</script>
+
+<script src="../js/farmers.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>

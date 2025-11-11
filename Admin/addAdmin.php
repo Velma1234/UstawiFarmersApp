@@ -77,6 +77,6 @@ $conn->close(); // closing the connection
 
     
     </div>
-   <script src="../js/app.js"></script> 
+   <script src="../js/farmers.js"></script> 
 </body>
 </html>

@@ -99,6 +99,7 @@ if (!$result) {
        </select>
 
       <button type="submit">Search</button>
+
     </form><br><br>
      
     <div class="marketsGrid">
@@ -113,19 +114,27 @@ if (!$result) {
                     echo "<h3><span class='marketCropTitle'>" . htmlspecialchars($row['cropname']) . "</span></h3>";
                 echo "</div>";
                 echo "<div class='cardBody'>";
+
                     echo "<div class='marketColumn'>";
                         echo "<h3>Wholesale Price</h3>";
                         echo "<p>" . htmlspecialchars($row['wholesaleprice'])." Ksh" . "</p>";
                     echo "</div>";
+
                     echo "<div class='marketColumn'>";
                         echo "<h3>Retail Price</h3>";
                         echo "<p>" . htmlspecialchars($row['retailprice'])." Ksh" . "</p>";
                     echo "</div>";
+
                 echo "</div>";
+
+                
+
+
                 echo "<div class='marketFooter'>";
                     echo "<span>Last updated: $lastUpdated</span>";
                     echo "<span class='marketLocation'>(" . htmlspecialchars($row['location']) . ")</span>";
                 echo "</div>";
+
             echo "</div>";
         }
     } else {
@@ -140,7 +149,11 @@ if (!$result) {
   </div>
 
 </div>
-    <script src="../js/app.js"></script>
+<div class="market">
+    <a href="sellCrops.php" class="floating-bubble" title="list your crops for sale"> 
+        Sell</a>
+</div>
+    
     <script src="../js/farmers.js"></script>
 </body>
 </html>

@@ -70,15 +70,16 @@ $result = $conn->query($sql);
 
         <div>
         <nav>
-        <ul>
-            <li><a href="adminPanel.php">Dashboard</a></li>
-            <li><a href="updateMarketPrices.php">Market Prices</a></li>
-            <li><a href="updatePlantingSeasons.php">Planting season</a></li>
-           
-            <li><a href="adminlogout.php">Profile</a></li>
-            
-            
-        </ul>
+        <button class="hamburger" aria-label="Menu">&#9776;
+                </button>
+                    <div class="menu">
+                        <ul>
+                           <li><a href="adminPanel.php">Dashboard</a></li>
+                           <li><a href="updateMarketPrices.php">Market Prices</a></li>
+                           <li><a href="updatePlantingSeasons.php">Planting season</a></li>
+                           <li><a href="adminlogout.php">Profile</a></li> 
+                        </ul>
+                    </div>
         </nav>
         </div>
 
@@ -139,8 +140,9 @@ $result = $conn->query($sql);
    </table> 
 </div>
   </div>
-  <script src="../js/app.js"></script>
 </body>
+<script src="../js/farmers.js"></script>
+
 </html>
 
 <?php

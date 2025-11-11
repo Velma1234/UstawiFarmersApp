@@ -12,6 +12,8 @@ h1{
     font-size: 3rem;
     padding: 5px;
 }
+
+
 .Form{
     margin: 0 auto;
     padding:20px;
@@ -221,6 +223,28 @@ h2{
     width: 200px;
     height: 200px;
 }
+.floating-bubble {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  background:whitesmoke;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 28px;
+  line-height: 60px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  text-decoration: none;
+  transition: transform 0.2s, background 0.2s;
+  z-index: 999;
+}
+.floating-bubble:hover {
+  background: #388e3c;
+  transform: scale(1.1);
+}
+
 
 
 
@@ -411,6 +435,21 @@ h2{
     color: white;
     width: 100%;
 }
+.sellBtn{
+     padding:8px;
+     border-radius: 7px;
+     background-color: #00800083;
+     cursor: pointer;
+     color: white;
+}
+.sellBtn a{
+    text-decoration: none;
+    color: white;
+}
+.sellBtn a:hover{
+    color: #001A00;
+}
+
 
 .marketFooter {
     width: 100%;
@@ -593,9 +632,136 @@ h2{
     padding: 7px;
     border-radius: 5px;
 }
+/* sell cropss section */
+.listCrop{
+    margin: 0 auto;
+    padding:20px;
+    background-color: white;
+    width: 400px;
+    height: fit-content;
+    border: 2px solid #1D4F06;
+    border-radius: 5px;
+    color: #1D4F06;
+    box-shadow: 0 8px 20px #488A0F
+}
+.listCrop label{
+    display: block;
+    font-weight: bolder;
+    padding: 5px;
+}
+.listCrop input{
+    padding: 8px 15px;
+    width: 370px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.listCrop button{
+    background-color: #1D4F06;
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border: 1px solid #1D4F06 ;
+    border-radius: 5px;
+}
+.listCrop button{
+    color: white;
+    font: bolder;
+    margin: 0 auto;
+    display: block;
+    padding: 7px;
+    border-radius: 5px;
+}
+/* experts section */
+.expertContainer {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .expertCard {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+    .expertCard h3 {
+      color: #2e7d32;
+      margin: 0;
+    }
+    .expertCard p {
+      color: #555;
+      margin: 5px 0 15px;
+    }
+    .contactLinks a {
+      display: block;
+      text-decoration: none;
+      padding: 10px;
+      border-radius: 6px;
+      margin-top: 8px;
+      color: white;
+      font-weight: 500;
+    }
+    .whatsapp { background-color: #25D366; }
+    .call { background-color: #2e7d32; }
 
 
 /* RESPONSIVE  */
+
+/* login and registration pages */
+
+/* Tablets & small laptops */
+@media (max-width: 768px) {
+  .Form {
+    width: 60%;
+    padding: 15px;
+  }
+
+  .Form input {
+    width: 90%;
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h4 a {
+    font-size: 1.1rem;
+  }
+}
+
+/* Small phones (portrait) */
+@media (max-width: 480px) {
+  .Form {
+    width: 90%;
+    padding: 10px;
+    box-shadow: 0 4px 10px #488A0F;
+  }
+
+  .Form input {
+    width: 70%;
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+
+  .Form button {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h4 a {
+    font-size: 1rem;
+  }
+}
+
+
+
 /* welcome page mobile screen */
 @media (max-width: 700px) {
   .Content {
@@ -661,5 +827,47 @@ h2{
     }
      
 }
+/* profile page */
+/* Tablets & small laptops */
+@media (max-width: 768px) {
+  .profileContainer {
+    width: 70%;
+    padding: 10px;
+  }
+
+  .profileContainer input {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .profileContainer button,
+  .logoutBtn {
+    width: 40%;
+  }
+}
+
+/* Small phones (portrait) */
+@media (max-width: 480px) {
+  .profileContainer {
+    width: 70%;
+    padding: 10px;
+    box-shadow: 0 4px 10px #488A0F;
+  }
+
+  .profileContainer input {
+    width: 90%;
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+
+  .profileContainer button,
+  .logoutBtn {
+    padding: 8px;
+    font-size: 0.9rem;
+    width: 50%;
+  }
+}
+
+
 
 

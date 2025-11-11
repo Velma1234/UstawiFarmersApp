@@ -1,14 +1,6 @@
 <?php
 // Database connection
-$servername = "localhost";
-$username = "root";
-$password = "Atienovelma@1";
-$dbname = "ustawifarmersdb";
-
-$conn = new mysqli($servername, $username, $password, $dbname);
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
-}
+requir ('../dbconnect');
 
 $cropDetails = "";
 $relatedHistory = "";
@@ -60,19 +52,32 @@ $conn->close();
 </head>
 <body>
     <!-- Top bar section -->
-    <div class="navSection">
-        <div><img src="../images/logo.png" alt="Logo" width="60"></div>
-        <div><h2>Ustawi Farmers</h2></div>
+    <!-- top bar section -->
+    <div class="navSection" >
         <div>
-            <nav>
-                <ul>
-                    <li><a href="welcome.php">Home</a></li>
-                    <li><a href="weather.php">Weather</a></li>
-                    <li><a href="market.php">Markets</a></li>
-                    <li><a href="planting.php">Seasons</a></li>
-                </ul>
-            </nav>
+            <img src="../images/logo.png" alt="Logo image">
         </div>
+
+        <div>
+            <h2>Ustawi Farmers</h2>
+        </div>
+
+        <div>
+        <nav>
+                <button class="hamburger" aria-label="Menu">&#9776;
+                </button>
+                    <div class="menu">
+                        <ul>
+                            <li><a href="welcome.php">Home</a></li>
+                            <li><a href="weather.php">Weather</a></li>
+                            <li><a href="market.php">Markets</a></li>
+                            <li><a href="planting.php">Seasons</a></li>
+                            <li><a href="profile.php">Profile</a></li>  
+                        </ul>
+                    </div>
+        </nav>
+        </div>
+
     </div>
 
     <!-- Crop details section -->
@@ -97,6 +102,6 @@ $conn->close();
             }
         });
     </script>
-    <script src="../js/app.js"></script>
+  <script src="../js/farmers.js"></script>
 </body>
 </html>

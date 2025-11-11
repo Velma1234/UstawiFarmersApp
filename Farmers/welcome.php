@@ -7,7 +7,6 @@
     <title>Home</title>
     <link rel="stylesheet" href="farmers.css?v=1.0.2">
 
-    <link rel="manifest" href="../manifest.json">
     
 </head>
 
@@ -29,7 +28,7 @@
                 </button>
                     <div class="menu">
                         <ul>
-                            <li><a href="welcome.php">Home</a></li>
+                            <li><a href="welcome.php" >Home</a></li>
                             <li><a href="weather.php">Weather</a></li>
                             <li><a href="market.php">Markets</a></li>
                             <li><a href="planting.php">Seasons</a></li>
@@ -45,12 +44,18 @@
 
 
     <div class="Content">
+
+
+    <div>
+        
+    </div>
+    
     <div class="intro">
         <div>
             <img src="../Images/ustawimage.png" alt="Ustawi img">
         </div>
         <div class="desc">
-            <p>
+            <p data-translate="welcome">
                Welcome to Ustawi Farmers App, your trusted farming companion! This is where you’ll find everything you need to make informed farming decisions 
             </p>
         </div>
@@ -106,9 +111,14 @@ You’ll find easy-to-follow guides on planting seasons and best practices so yo
     </div>
 
 </div>
+<div class="expert">
+    <a href="experts.php" class="floating-bubble" title="Talk to an Expert"> 
+        💬</a>
+</div>
+
 
 <script src="../js/farmers.js"></script>
-<script src="../js/app.js"></script>
 
 </body>
+
 </html>
