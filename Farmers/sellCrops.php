@@ -126,6 +126,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['btn'])) {
                 
                 $success_msg = "Crop posted successfully! Buyers will be notified.";
                 $_SESSION['whatsapp_share'] = $whatsapp_message;
+                //redirect to thesame page
+                header("Location: sellCrops.php?success=1");
+                exit;
                 
             } else {
                 $error_msg = "Error posting crop: " . $sale_data->error;
@@ -204,13 +207,13 @@ function queueSMS($conn, $phone, $message) {
 
 // Generate WhatsApp share message
 function generateWhatsAppMessage($crop, $quantity, $price, $region, $contact) {
-    $base_url = "https://yourdomain.com/market.php"; // Your public market page
-    $message = "🌾 *Ustawi Farmers Marketplace*\n\n";
-    $message .= "📦 Crop: *$crop*\n";
-    $message .= "⚖️ Quantity: *{$quantity} kg*\n";
-    $message .= "💰 Price: *Ksh {$price} per kg*\n";
-    $message .= "📍 Location: *$region*\n";
-    $message .= "📞 Contact: *$contact*\n\n";
+    $base_url = "https://yourdomain.com/market.php";
+    $message = " *Ustawi Farmers Marketplace*\n\n";
+    $message .= " Crop: *$crop*\n";
+    $message .= " Quantity: *{$quantity} kg*\n";
+    $message .= " Price: *Ksh {$price} per kg*\n";
+    $message .= " Location: *$region*\n";
+    $message .= " Contact: *$contact*\n\n";
     $message .= "View all available crops: $base_url";
     
     return urlencode($message);
@@ -301,7 +304,7 @@ $conn->close();
     <!-- Navigation -->
     <div class="navSection">
         <div>
-            <img src="../images/logo.png" alt="Logo">
+               <a href="welcome.php"><img src="../images/logo.png" alt="Logo image"></a>
         </div>
         <div>
             <h2>Ustawi Farmers</h2>
@@ -386,16 +389,17 @@ $conn->close();
 
         <!-- External Market Linkages -->
         <div class="market-links">
+               <p><strong> Tip:</strong> Post in multiple places to reach more buyers!</p>
             <h3> Other Places to Sell Your Produce</h3>
             <p>We recommend posting on these trusted platforms too:</p>
             <ul>
                 <li> <a href="https://twiga.com" target="_blank">Twiga Foods</a> - Direct to retailers</li>
-                <li> <a href="https://farmersplace.co.ke" target="_blank">Farmers Place</a> - Online marketplace</li>
-                <li> <a href="https://farmshine.co.ke" target="_blank">FarmShine</a> - Farm-to-consumer delivery</li>
-                <li> <a href="https://wefarm.com" target="_blank">WeFarm</a> - Farmer community & trade</li>
+                <li> <a href="https://zucchini.co.ke/collections/vegetables?srsltid=AfmBOor-Ca-0C8yx1X_MzViu6ePsOz3M_Ttr8j3WUE_mC9KPVxJRQ-TM" target="_blank">Zuchini Food Market</a> - Online marketplace</li>
+                <li> <a href="https://www.fmk.co.ke/" target="_blank">Farmers Market Kenya</a> - Farm-to-consumer delivery</li>
+                <li> <a href="https://mkulimaonline.org/blog/farmers-online-market-kenya/" target="_blank">Mkulima online</a> - Farmer community & trade</li>
                 <li> <strong>Local Markets:</strong> Bungoma Town Market, Chwele Market, Kimilili Market</li>
             </ul>
-            <p><strong> Tip:</strong> Post in multiple places to reach more buyers!</p>
+         
         </div>
     </div>
 

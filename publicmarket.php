@@ -114,7 +114,7 @@ $result = mysqli_query($conn, $sql);
             </nav>
         </div>
     </div>
-     <h1>Public Farmers Market</h1>
+     <h1>Buy from our farmers</h1>
 
   <div class="marketContainer">
 <?php

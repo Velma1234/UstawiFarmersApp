@@ -33,7 +33,7 @@ $conn->close();
     <!-- top bar section -->
     <div class="navSection" >
         <div>
-            <img src="../images/logo.png" alt="Logo image">
+               <a href="welcome.php"><img src="../images/logo.png" alt="Logo image"></a>
         </div>
 
         <div>

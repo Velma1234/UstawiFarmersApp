@@ -1,6 +1,6 @@
 <?php
 // Database connection
-requir ('../dbconnect');
+require ('../dbconnect.php');
 
 $cropDetails = "";
 $relatedHistory = "";
@@ -52,10 +52,10 @@ $conn->close();
 </head>
 <body>
     <!-- Top bar section -->
-    <!-- top bar section -->
+    <
     <div class="navSection" >
         <div>
-            <img src="../images/logo.png" alt="Logo image">
+               <a href="welcome.php"><img src="../images/logo.png" alt="Logo image"></a>
         </div>
 
         <div>

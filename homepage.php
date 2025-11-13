@@ -97,7 +97,7 @@
      </div>
    
      <footer>
-        <p>Coded by Velma Atieno <span>&copy;</span> 2025</p>
+        <p><span>&copy;</span> 2025  Ustawi farmers Application</p>
      </footer>
 
      <script src="js/farmers.js"></script>
